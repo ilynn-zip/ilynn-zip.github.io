@@ -52,7 +52,6 @@ body {
     overflow: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    animation: fadeIn 1.4s ease both;
 }
 
 @keyframes fadeIn {
@@ -164,6 +163,7 @@ body.loading::after {
     height: 100dvh;
     transition: transform 0.75s var(--ease);
     will-change: transform;
+    animation: fadeIn 1.4s ease both;
 }
 
 .section {
@@ -349,6 +349,8 @@ body.loading::after {
     text-transform: uppercase;
     color: var(--muted);
     pointer-events: none;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
 }
 
 .topbar::before {
@@ -459,6 +461,8 @@ body.loading::after {
     text-transform: uppercase;
     color: var(--muted);
     pointer-events: none;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
 }
 
 .footbar::before {
@@ -1397,7 +1401,7 @@ h2 {
 
 @media (max-width: 640px) {
     .section-scroll {
-        padding: 76px 20px 76px;
+        padding: 76px 20px 84px;
     }
 
     .topbar {
@@ -1409,9 +1413,13 @@ h2 {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        gap: 6px;
-        height: 64px;
+        gap: 14px;
+        height: 72px;
         padding: 0 20px;
+    }
+
+    .section-nav button::after {
+        bottom: -5px;
     }
 
     .foot-left {
@@ -1422,14 +1430,6 @@ h2 {
         font-size: 9px;
         letter-spacing: .12em;
         color: var(--muted);
-    }
-
-    .foot-left {
-        display: none;
-    }
-
-    .foot-right {
-        font-size: 10px;
     }
 
     h1 {
