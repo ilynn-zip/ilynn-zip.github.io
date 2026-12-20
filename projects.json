@@ -1,0 +1,168 @@
+{
+  "en": [
+    {
+      "index": "09",
+      "name": "Ember Glyph",
+      "type": "minijam 218",
+      "image": "ember-glyph.png",
+      "imageAlt": "Ember Glyph",
+      "description": "An ancient mystical duel",
+      "href": "https://ilynn.itch.io/ember-glyph"
+    },
+    {
+      "index": "08",
+      "name": "resume",
+      "type": "",
+      "image": "resume.png",
+      "imageAlt": "resume",
+      "description": "I'm tired",
+      "href": "https://ilynn.itch.io/resume"
+    },
+    {
+      "index": "07",
+      "name": "Golden Cave",
+      "type": "minijam 202",
+      "image": "goldencave.png",
+      "imageAlt": "Golden Cave",
+      "description": "Protect your treasure as a mighty dragon!",
+      "href": "https://ilynn.itch.io/golden-cave"
+    },
+    {
+      "index": "06",
+      "name": "Generic Horror .1 Demo",
+      "type": "demo",
+      "image": "generic-horror.png",
+      "imageAlt": "Generic Horror .1 Demo",
+      "description": "A short horror about debt.",
+      "href": "https://ilynn.itch.io/generic-horror-1"
+    },
+    {
+      "index": "05",
+      "name": "Pill pigments",
+      "type": "",
+      "image": "pill-pigments.png",
+      "imageAlt": "Pill pigments",
+      "description": "Your task: to paint the chaos in a single color, pacifying the inner demons.",
+      "href": "https://ilynn.itch.io/pill-pigments"
+    },
+    {
+      "index": "04",
+      "name": "Color's Formula",
+      "type": "",
+      "image": "colors-formula.png",
+      "imageAlt": "Color's Formula",
+      "description": "Color puzzle. Try to match the original color by mixing different shades.",
+      "href": "https://ilynn.itch.io/colors-formula"
+    },
+    {
+      "index": "03",
+      "name": "Runeshot",
+      "type": "minijam 149",
+      "image": "runeshot.png",
+      "imageAlt": "Runeshot",
+      "description": "The runes marked on the bullets are your weapon. Become a true Runeshot master!",
+      "href": "https://example.com/projects/silence"
+    },
+    {
+      "index": "02",
+      "name": "Copy TV",
+      "type": "minijam 111",
+      "image": "copy-tv.png",
+      "imageAlt": "Copy TV",
+      "description": "A platformer puzzle game about a TV-dude.",
+      "href": "https://ilynn.itch.io/copy-tv-minijam-111"
+    },
+    {
+      "index": "01",
+      "name": "Blue chicken",
+      "type": "minijam 97",
+      "image": "blue-chicken.png",
+      "imageAlt": "Blue chicken",
+      "description": "A simple platformer with rocket jump mechanics was made for the MiniJam.",
+      "href": "https://ilynn.itch.io/blue-chicken-minijam97"
+    }
+  ],
+  "ru": [
+    {
+      "index": "09",
+      "name": "Ember Glyph",
+      "type": "minijam 218",
+      "image": "ember-glyph.png",
+      "imageAlt": "Ember Glyph",
+      "description": "Древняя мистическая дуэль",
+      "href": "https://ilynn.itch.io/ember-glyph"
+    },
+    {
+      "index": "08",
+      "name": "resume",
+      "type": "",
+      "image": "resume.png",
+      "imageAlt": "resume",
+      "description": "Я устал",
+      "href": "https://ilynn.itch.io/resume"
+    },
+    {
+      "index": "07",
+      "name": "Golden Cave",
+      "type": "minijam 202",
+      "image": "goldencave.png",
+      "imageAlt": "Golden Cave",
+      "description": "Защити свои сокровища в роли могучего дракона!",
+      "href": "https://ilynn.itch.io/golden-cave"
+    },
+    {
+      "index": "06",
+      "name": "Generic Horror .1 Demo",
+      "type": "demo",
+      "image": "generic-horror.png",
+      "imageAlt": "Generic Horror .1 Demo",
+      "description": "Короткий хоррор о долге.",
+      "href": "https://ilynn.itch.io/generic-horror-1"
+    },
+    {
+      "index": "05",
+      "name": "Pill pigments",
+      "type": "",
+      "image": "pill-pigments.png",
+      "imageAlt": "Pill pigments",
+      "description": "Ваша задача: раскрасить хаос в один цвет, усмирив внутренних демонов.",
+      "href": "https://ilynn.itch.io/pill-pigments"
+    },
+    {
+      "index": "04",
+      "name": "Color's Formula",
+      "type": "",
+      "image": "colors-formula.png",
+      "imageAlt": "Color's Formula",
+      "description": "Цветовая головолмка. Попробуй подобрать исходный цвет, смешивая разные оттенки.",
+      "href": "https://ilynn.itch.io/colors-formula"
+    },
+    {
+      "index": "03",
+      "name": "Runeshot",
+      "type": "minijam 149",
+      "image": "runeshot.png",
+      "imageAlt": "Runeshot",
+      "description": "Руны, нанесённые на пули, — ваше оружие. Станьте настоящим мастером runeshot!",
+      "href": "https://example.com/projects/silence"
+    },
+    {
+      "index": "02",
+      "name": "Copy TV",
+      "type": "minijam 111",
+      "image": "copy-tv.png",
+      "imageAlt": "Copy TV",
+      "description": "Платформер головоломка про ТВ-челвечка.",
+      "href": "https://ilynn.itch.io/copy-tv-minijam-111"
+    },
+    {
+      "index": "01",
+      "name": "Blue chicken",
+      "type": "minijam 97",
+      "image": "blue-chicken.png",
+      "imageAlt": "Blue chicken",
+      "description": "Простенький платформер, с механикой рокетджампа, был сделан для миниджема.",
+      "href": "https://ilynn.itch.io/blue-chicken-minijam97"
+    }
+  ]
+}

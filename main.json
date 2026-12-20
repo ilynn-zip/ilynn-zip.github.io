@@ -1,0 +1,122 @@
+{
+  "en": {
+    "meta": {
+      "title": "Ilynn. Me. Dev."
+    },
+    "topbar": {
+      "brand": "Ilynn. Me. Dev.",
+      "role": "Drinking cofee"
+    },
+    "aria": {
+      "theme": "Toggle theme",
+      "lang": "Switch language"
+    },
+    "nav": {
+      "profile": "That's me",
+      "works": "Projects"
+    },
+    "profile": {
+      "watermark": "About",
+      "kicker": "That's me",
+      "nameFirst": "Victor",
+      "nameLast": "Ilynn",
+      "portrait": "assets/ilynn2.png",
+      "portraitAlt": "Ilynn",
+      "role": "TO · DO",
+      "bio": "Hi! This is my gaming lab. Here I create worlds, invent mechanics, and experiment with visuals. Simply because I can and love doing it.",
+      "skills": [
+        "Genius",
+        "NOT a billionaire",
+        "Playboy",
+        "Philanthropist"
+      ],
+      "quote": "something went wrong"
+    },
+    "contacts": [
+      {
+        "icon": "telegram",
+        "label": "Telegram",
+        "sub": "@nepridumivay",
+        "href": "https://t.me/nepridumivay"
+      },
+      {
+        "icon": "itch",
+        "label": "itch.io",
+        "sub": "ilynn",
+        "href": "https://ilynn.itch.io"
+      },
+      {
+        "icon": "github",
+        "label": "GitHub",
+        "sub": "ilynn-zip",
+        "href": "https://github.com/ilynn-zip"
+      }
+    ],
+    "works": {
+      "watermark": "Projects",
+      "kicker": "Here is what I finished, almost",
+      "title": "Here is what I finished, almost",
+      "note": "to be played"
+    }
+  },
+  "ru": {
+    "meta": {
+      "title": "Ilynn. Me. Dev."
+    },
+    "topbar": {
+      "brand": "Ilynn. Me. Dev.",
+      "role": "Пью кофе"
+    },
+    "aria": {
+      "theme": "Переключить тему",
+      "lang": "Сменить язык"
+    },
+    "nav": {
+      "profile": "Это я",
+      "works": "Проекты"
+    },
+    "profile": {
+      "watermark": "About",
+      "kicker": "Это я",
+      "nameFirst": "Виктор",
+      "nameLast": "Ilynn",
+      "portrait": "assets/ilynn2.png",
+      "portraitAlt": "Ilynn",
+      "role": "TO · DO",
+      "bio": "Привет! Это моя игровая лаборатория. Здесь я создаю миры, изобретаю механику и экспериментирую с визуалом. Просто потому что могу и люблю это делать.",
+      "skills": [
+        "Гений",
+        "НЕ миллиардер",
+        "Плейбой",
+        "Филантроп"
+      ],
+      "quote": "что-то пошло не так"
+    },
+    "contacts": [
+      {
+        "icon": "telegram",
+        "label": "Telegram",
+        "sub": "@nepridumivay",
+        "href": "https://t.me/nepridumivay"
+      },
+      {
+        "icon": "itch",
+        "label": "itch.io",
+        "sub": "ilynn.itch.io",
+        "href": "https://ilynn.itch.io"
+      },
+      {
+        "icon": "github",
+        "label": "GitHub",
+        "sub": "ilynn-zip",
+        "href": "https://github.com/ilynn-zip"
+      }
+    ],
+    "works": {
+      "watermark": "Projects",
+      "kicker": "Здесь то, что доделал до конца, почти",
+      "title": "Здесь то, что доделал до конца, почти",
+      "note": "быть сыгранными"
+    }
+  }
+}
