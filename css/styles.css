@@ -29,8 +29,8 @@
 }
 
 /* ============================================================
-     BASE
-     ============================================================ */
+   BASE
+   ============================================================ */
 *,
 *::before,
 *::after {
@@ -75,8 +75,8 @@ img {
 }
 
 /* ============================================================
-     ATMOSPHERE
-     ============================================================ */
+   ATMOSPHERE
+   ============================================================ */
 .grain {
     position: fixed;
     inset: 0;
@@ -104,8 +104,8 @@ img {
 }
 
 /* ============================================================
-     LOADING / ERROR
-     ============================================================ */
+   LOADING / ERROR
+   ============================================================ */
 body.loading .track,
 body.loading .footbar {
     visibility: hidden;
@@ -154,8 +154,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     TRACK (slider)
-     ============================================================ */
+   TRACK (slider)
+   ============================================================ */
 .track {
     display: flex;
     width: 200vw;
@@ -177,8 +177,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     BLOB PALETTE
-     ============================================================ */
+   BLOB PALETTE
+   ============================================================ */
 .section#about {
     --b1: rgba(125, 145, 210, 0.30);
     --b2: rgba(95, 115, 180, 0.22);
@@ -268,8 +268,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     SCROLL CONTAINER
-     ============================================================ */
+   SCROLL CONTAINER
+   ============================================================ */
 .section-scroll {
     position: relative;
     z-index: 1;
@@ -299,8 +299,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     WATERMARK
-     ============================================================ */
+   WATERMARK
+   ============================================================ */
 .watermark {
     position: absolute;
     right: 2.5vw;
@@ -330,8 +330,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     TOPBAR
-     ============================================================ */
+   TOPBAR
+   ============================================================ */
 .topbar {
     position: fixed;
     top: 0;
@@ -442,8 +442,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     FOOTBAR
-     ============================================================ */
+   FOOTBAR
+   ============================================================ */
 .footbar {
     position: fixed;
     bottom: 0;
@@ -533,8 +533,8 @@ body.loading::after {
 }
 
 /* ============================================================
-     TYPOGRAPHY
-     ============================================================ */
+   TYPOGRAPHY
+   ============================================================ */
 .kicker {
     display: flex;
     align-items: center;
@@ -765,8 +765,8 @@ h2 {
 }
 
 /* ============================================================
-     SECTION 01 — PROFILE
-     ============================================================ */
+   SECTION 01 — PROFILE
+   ============================================================ */
 .about-grid {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
@@ -825,8 +825,8 @@ h2 {
 }
 
 /* ============================================================
-     PORTRAIT — рамка-эхо + уголок-видоискатель
-     ============================================================ */
+   PORTRAIT — рамка-эхо + уголок + блик
+   ============================================================ */
 .portrait-wrap {
     position: relative;
     isolation: isolate;
@@ -834,7 +834,6 @@ h2 {
     max-width: 340px;
 }
 
-/* смещённая рамка позади фото — «заземляет» его */
 .portrait-wrap::before {
     content: '';
     position: absolute;
@@ -845,7 +844,6 @@ h2 {
     z-index: 0;
 }
 
-/* акцентный уголок-видоискатель в левом верхнем углу */
 .portrait-wrap::after {
     content: '';
     position: absolute;
@@ -868,6 +866,32 @@ h2 {
     z-index: 1;
 }
 
+.portrait::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    -webkit-mask-image: linear-gradient(120deg,
+            transparent 30%,
+            #000 50%,
+            transparent 70%);
+    mask-image: linear-gradient(120deg,
+            transparent 30%,
+            #000 50%,
+            transparent 70%);
+    transform: translateX(-100%);
+    opacity: 0;
+    transition: transform .7s var(--ease), opacity .3s;
+}
+
+.portrait:hover::after {
+    transform: translateX(100%);
+    opacity: 1;
+}
+
 .portrait img {
     width: 100%;
     height: 100%;
@@ -887,23 +911,6 @@ h2 {
 
 [data-theme="light"] .portrait:hover img {
     filter: grayscale(.25) contrast(1.1) brightness(1.05) sepia(.1);
-}
-
-/* полоса снизу портрета */
-.portrait::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    height: 2px;
-    width: 0;
-    background: var(--accent);
-    transition: width .7s var(--ease);
-    z-index: 4;
-}
-
-.portrait:hover::after {
-    width: 100%;
 }
 
 .skills {
@@ -931,8 +938,8 @@ h2 {
 }
 
 /* ============================================================
-     CONTACTS
-     ============================================================ */
+   CONTACTS
+   ============================================================ */
 .contacts {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1037,8 +1044,8 @@ h2 {
 }
 
 /* ============================================================
-     QUOTE / THOUGHTS — печатающиеся мысли
-     ============================================================ */
+   QUOTE / THOUGHTS — печатающиеся мысли
+   ============================================================ */
 .quote {
     font-family: var(--sans);
     font-weight: 300;
@@ -1076,8 +1083,8 @@ h2 {
 }
 
 /* ============================================================
-     SECTION 02 — WORKS
-     ============================================================ */
+   SECTION 02 — WORKS
+   ============================================================ */
 .projects-head {
     display: flex;
     flex-wrap: wrap;
@@ -1154,25 +1161,24 @@ h2 {
 }
 
 /* ============================================================
-     PROJECT DESCRIPTION — выезжает снизу при ховере
-     ============================================================ */
+   PROJECT DESCRIPTION — выезжает снизу при ховере
+   ============================================================ */
 .project-desc {
     position: absolute;
     left: 0;
     right: 0;
     bottom: 0;
-    padding: 28px 14px 12px;
-    background: linear-gradient(to top,
-            rgba(27, 29, 35, .98) 0%,
-            rgba(27, 29, 35, .95) 55%,
-            rgba(27, 29, 35, 0) 100%);
+    padding: 14px 14px 14px;
+    background: rgba(27, 29, 35, .65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
     color: var(--fg);
     font-family: var(--sans);
     font-weight: 300;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.5;
     transform: translateY(100%);
-    transition: transform .55s var(--ease);
+    transition: transform .35s var(--ease);
     z-index: 3;
     pointer-events: none;
 }
@@ -1183,10 +1189,7 @@ h2 {
 }
 
 [data-theme="light"] .project-desc {
-    background: linear-gradient(to top,
-            rgba(239, 234, 224, .98) 0%,
-            rgba(239, 234, 224, .95) 55%,
-            rgba(239, 234, 224, 0) 100%);
+    background: rgba(239, 234, 224, .7);
 }
 
 /* бейдж с номером */
@@ -1241,8 +1244,8 @@ h2 {
 }
 
 /* ============================================================
-     RESPONSIVE — HEIGHT
-     ============================================================ */
+   RESPONSIVE — HEIGHT
+   ============================================================ */
 @media (max-height: 820px) {
     .section-scroll {
         padding: 76px 8vw 68px;
@@ -1296,8 +1299,8 @@ h2 {
 }
 
 /* ============================================================
-     REDUCED MOTION
-     ============================================================ */
+   REDUCED MOTION
+   ============================================================ */
 @media (prefers-reduced-motion: reduce) {
     .bg-blobs span {
         animation: none;
@@ -1342,8 +1345,8 @@ h2 {
 }
 
 /* ============================================================
-     RESPONSIVE — WIDTH
-     ============================================================ */
+   RESPONSIVE — WIDTH
+   ============================================================ */
 @media (max-width: 900px) {
     .projects-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1561,8 +1564,7 @@ h2 {
         height: 13px;
     }
 
-    /* на таче ховера нет — полосы не нужны */
-    .portrait::after,
+    /* на таче ховера нет — полосу у карточки не показываем */
     .project-thumb::after {
         display: none;
     }
@@ -1572,6 +1574,8 @@ h2 {
         position: static;
         transform: none;
         background: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
         padding: 14px 2px 0;
         color: var(--fg-dim);
         font-size: 13px;
@@ -1581,6 +1585,34 @@ h2 {
 
     .project:hover .project-desc {
         transform: none;
+    }
+
+    .portrait:hover::after {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    .portrait:hover img {
+        filter: grayscale(.55) contrast(1.08) brightness(.88) sepia(.12);
+        transform: scale(1);
+    }
+
+    [data-theme="light"] .portrait:hover img {
+        filter: grayscale(.55) contrast(1.04) brightness(1.02) sepia(.08);
+    }
+
+    .portrait:active::after {
+        transform: translateX(100%);
+        opacity: 1;
+    }
+
+    .portrait:active img {
+        filter: grayscale(.25) contrast(1.15) brightness(.98) sepia(.15);
+        transform: scale(1.03);
+    }
+
+    [data-theme="light"] .portrait:active img {
+        filter: grayscale(.25) contrast(1.1) brightness(1.05) sepia(.1);
     }
 }
 
