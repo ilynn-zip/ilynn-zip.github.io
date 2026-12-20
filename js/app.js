@@ -339,7 +339,7 @@ window.App = (function () {
         const year = new Date().getFullYear();
         const name = [d.profile && d.profile.nameLast]
             .filter(Boolean).join(' ').trim();
-        el.textContent = name ? `© ${year} ${name}. All rights reserved.` : `© ${year}. All rights reserved.`;
+        el.textContent = name ? `© ${year} ${name}` : `© ${year} All rights reserved.`;
     }
 
     function renderAll(portfolio, projects, thoughts) {
